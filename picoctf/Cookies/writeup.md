@@ -31,7 +31,7 @@ I type in "snickerdoodle" in the text field, which gives me the following respon
 
 It also changes my cookie's value to 0.
 
-Looking at the *Network* tab, it sends a POST request to a subdirectory `/search` with my input as the payload, changing my cookie, then it sends a GET request to a subdirectory with the name `/check`.
+Looking at the *Network* tab, it sends a `POST` request to a subdirectory `/search` with my input as the payload, changing my cookie, then it sends a `GET` request to a subdirectory with the name `/check`.
 
 Likewise, trying out different cookies like "oatmeal raisin" or "sugar" gives us similar responses with different cookie values, supporting our previous hypothesis.
 
