@@ -27,7 +27,7 @@ Seeing that it is a small integer, this seems like an index or ID of sorts.
 
 I type in "snickerdoodle" in the text field, which gives me the following response
 
-<img src="./images/response.png" alt="page saying "I love snickerdoodle cookies!"" width="500"> 
+<img src="./images/response.png" alt="page saying I love snickerdoodle cookies!" width="500"> 
 
 It also changes my cookie's value to 0.
 
