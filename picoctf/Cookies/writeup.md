@@ -15,11 +15,11 @@ The cookies that the challenge refers to are, of course, a nod to [web cookies](
 
 Upon entering the website, a text input field is visible, with "snickerdoodle" as the placeholder, prompting for different kinds of cookies.
 
-<img src="./images/index.png" alt="input prompt" width="300"> 
+<img src="./images/index.png" alt="input prompt" width="500"> 
 
 Given the challenge's hint regarding "cookies," my first instinct is to go to the [Developer Tools](https://www.geeksforgeeks.org/javascript/browser-developer-tools/) and look for the cookies in the *Application* tab. The cookie is simply labelled "name" and initially has the value of -1.
 
-<img src="./images/cookie_name_value.png" alt="cookie table in application tab" width="300"> 
+<img src="./images/cookie_name_value.png" alt="cookie table in application tab" width="500"> 
 
 Seeing that it is a small integer, this seems like an index or ID of sorts.
 
@@ -27,7 +27,7 @@ Seeing that it is a small integer, this seems like an index or ID of sorts.
 
 I type in "snickerdoodle" in the text field, which gives me the following response
 
-<img src="./images/response.png" alt="page saying "I love snickerdoodle cookies!"" width="300"> 
+<img src="./images/response.png" alt="page saying "I love snickerdoodle cookies!"" width="500"> 
 
 It also changes my cookie's value to 0.
 
@@ -39,7 +39,7 @@ Manually changing the cookie to a value of 1, gives the response "I love chocola
 
 Typing in something random like "foo," gives the response "That doesn't appear to be a valid cookie" and sets the cookie value back to -1.
 
-<img src="./images/not_cookie.png" alt="not a cookie" width="300"> 
+<img src="./images/not_cookie.png" alt="not a cookie" width="500"> 
 
 ## Solution
 
