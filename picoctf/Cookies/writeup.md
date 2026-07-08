@@ -15,11 +15,11 @@ The cookies that the challenge refers to are, of course, a nod to [web cookies](
 
 Upon entering the website, a text input field is visible, with "snickerdoodle" as the placeholder, prompting for different kinds of cookies.
 
-![input prompt](./images/index.png) 
+<img src="./images/index.png" alt="input prompt" width="300"> 
 
 Given the challenge's hint regarding "cookies," my first instinct is to go to the [Developer Tools](https://www.geeksforgeeks.org/javascript/browser-developer-tools/) and look for the cookies in the *Application* tab. The cookie is simply labelled "name" and initially has the value of -1.
 
-![cookie table in application tab](./images/cookie_name_value.png) 
+<img src="./images/cookie_name_value.png" alt="cookie table in application tab" width="300"> 
 
 Seeing that it is a small integer, this seems like an index or ID of sorts.
 
@@ -27,11 +27,11 @@ Seeing that it is a small integer, this seems like an index or ID of sorts.
 
 I type in "snickerdoodle" in the text field, which gives me the following response
 
-![page saying "I love snickerdoodle cookies!"](./images/response.png) 
+<img src="./images/response.png" alt="page saying "I love snickerdoodle cookies!"" width="300"> 
 
 It also changes my cookie's value to 0.
 
-Looking at the *Network* tab, it sends a `POST` request to a subdirectory `/search` with my input as the payload, changing my cookie, then it sends a `GET` request to a subdirectory with the name `/check`.
+Looking at the *Network* tab, it sends a POST request to a subdirectory `/search` with my input as the payload, changing my cookie, then it sends a GET request to a subdirectory with the name `/check`.
 
 Likewise, trying out different cookies like "oatmeal raisin" or "sugar" gives us similar responses with different cookie values, supporting our previous hypothesis.
 
@@ -39,7 +39,7 @@ Manually changing the cookie to a value of 1, gives the response "I love chocola
 
 Typing in something random like "foo," gives the response "That doesn't appear to be a valid cookie" and sets the cookie value back to -1.
 
-![not a cookie](./images/not_cookie.png) 
+<img src="./images/not_cookie.png" alt="not a cookie" width="300"> 
 
 ## Solution
 
